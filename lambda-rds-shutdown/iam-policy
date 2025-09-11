@@ -1,0 +1,15 @@
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Effect": "Allow",
+            "Action": [
+                "lambda:InvokeFunction"
+            ],
+            "Resource": [
+                "arn:aws:lambda:af-south-1:552119589953:function:rds-shutdown-southAfrica-region:*",
+                "arn:aws:lambda:af-south-1:552119589953:function:rds-shutdown-southAfrica-region"
+            ]
+        }
+    ]
+}
