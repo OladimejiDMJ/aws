@@ -1,0 +1,18 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "AllowStartStopSpecificInstances",
+      "Effect": "Allow",
+      "Action": [
+        "ec2:StartInstances",
+        "ec2:StopInstances",
+        "ec2:DescribeInstances"
+      ],
+      "Resource": [
+        "arn:aws:ec2:region:accountId:instance/instanceId",
+        "arn:aws:ec2:region:536697265646:instance/instanceId"
+      ]
+    }
+  ]
+}
